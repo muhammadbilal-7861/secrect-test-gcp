@@ -1,6 +1,0 @@
-node_modules/
-.env
-.env.*
-!.env.example
-gcp-credentials.json
-*.service-account.json
